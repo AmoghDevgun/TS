@@ -30,6 +30,6 @@ if (args[2] === "decode") {
          const decoded = decodeBencode(bencodedValue);
          console.log(JSON.stringify(decoded));
      } catch (error) {
-         console.error(error.messag e);
+         console.error(error.message);
      }
 }
